@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "810157677967",
+    "project_id": "mealsapp-23783",
+    "storage_bucket": "mealsapp-23783.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810157677967:android:be8176b226c29966a5bffa",
+        "android_client_info": {
+          "package_name": "com.example.el_bershama"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpp_NNEyzYfG0qmHSw9vB5RzCAfOIRm-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810157677967:android:aa8e8fefcf662211a5bffa",
+        "android_client_info": {
+          "package_name": "com.example.nti5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpp_NNEyzYfG0qmHSw9vB5RzCAfOIRm-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
